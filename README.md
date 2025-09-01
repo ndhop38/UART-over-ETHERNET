@@ -49,11 +49,3 @@ Bottom Layer:
 <img width="1421" height="487" alt="image" src="https://github.com/user-attachments/assets/1679640a-855a-4615-bfe3-17fa73c4a51a" />
 
 
-## ✔️ Kiểm tra & đánh giá
-
-- Kiểm tra kết nối USB → UART bằng phần mềm terminal (Putty, RealTerm…)
-- Đo tín hiệu RS-232 bằng oscilloscope
-- Test truyền dữ liệu qua cáp RJ45 dài
-- Đánh giá độ ổn định khi hoạt động lâu dài
-
----
