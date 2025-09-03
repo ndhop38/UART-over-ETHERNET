@@ -41,7 +41,8 @@ Top Layer:
 ---
 Bottom Layer:
 
-<img width="1379" height="510" alt="image" src="https://github.com/user-attachments/assets/44cb9e3e-a579-41ed-af40-eedbdf8ddbdc" />
+<img width="1380" height="509" alt="image" src="https://github.com/user-attachments/assets/dba59ec0-d2d9-4334-9260-069e05777dad" />
+
 
 ---
 3D Model: 
